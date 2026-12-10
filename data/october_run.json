@@ -1,0 +1,209 @@
+{
+  "august_first": "2017-08-02",
+  "august_last": "2017-08-31",
+  "october_first": "2017-10-01",
+  "october_last": "2017-10-31",
+  "prior_september_features_and_all_predictions_exactly_reproduced": true,
+  "same_october_reference_days": 15,
+  "october_days_with_any_GLO_passing_initial_spectral_qc": 31,
+  "positive_snow_record_days": [],
+  "snow_record_available_days": 0,
+  "station_air_min_at_or_below_zero_days": [
+    283,
+    288,
+    289,
+    290,
+    295,
+    300
+  ],
+  "nldas_air_min_at_or_below_zero_days": [
+    276,
+    282,
+    283,
+    288,
+    294,
+    295,
+    297,
+    300
+  ],
+  "october_reference_range": [
+    0.108,
+    0.351
+  ],
+  "configuration": {
+    "7_satellites": {
+      "gps": [
+        "G01",
+        "G03",
+        "G11",
+        "G12",
+        "G13",
+        "G28"
+      ],
+      "glonass": [
+        "R24"
+      ],
+      "n_fit": 18,
+      "min_training_reference": 0.037,
+      "max_training_reference": 0.104,
+      "model_params": {
+        "S7_LR": {
+          "intercept": 0.06503285852101615,
+          "slope": 0.1168780742189173
+        },
+        "S7_RBF": {
+          "train_mean": 0.007799460502068438,
+          "train_std": 0.052173744855071216,
+          "centers": [
+            -0.9764686334791561,
+            -0.5278502603295057,
+            -0.33795976466694766,
+            0.2161849689013462,
+            1.2482042229009251
+          ],
+          "width": 1.0,
+          "ridge": 0.5,
+          "weights": [
+            0.08766968325499164,
+            -0.016956414980464442,
+            -0.007244077846892247,
+            -0.002678642994621589,
+            0.0031692626579314575,
+            -0.014950571809735774
+          ]
+        },
+        "S7_RF": {
+          "n_estimators": 500,
+          "max_depth": 3,
+          "min_samples_leaf": 3,
+          "max_features": 1.0,
+          "bootstrap": true,
+          "random_state": 201708,
+          "n_jobs": 1
+        },
+        "S8_LR": {
+          "intercept": 0.0651065764430106,
+          "slope": 0.11570318968919133
+        },
+        "S8_RBF": {
+          "train_mean": 0.007241528981911083,
+          "train_std": 0.05269440306298648,
+          "centers": [
+            -1.0055052427774143,
+            -0.5269065349695367,
+            -0.32097839238144665,
+            0.22855674327885822,
+            1.2406939740692031
+          ],
+          "width": 1.0,
+          "ridge": 0.5,
+          "weights": [
+            0.08817639824700266,
+            -0.01682065762585377,
+            -0.007410080536925414,
+            -0.002767334078990327,
+            0.0023802748981625907,
+            -0.014914891016462154
+          ]
+        },
+        "S8_RF": {
+          "n_estimators": 500,
+          "max_depth": 3,
+          "min_samples_leaf": 3,
+          "max_features": 1.0,
+          "bootstrap": true,
+          "random_state": 201708,
+          "n_jobs": 1
+        }
+      }
+    },
+    "9_satellites": {
+      "gps": [
+        "G01",
+        "G03",
+        "G11",
+        "G12",
+        "G13",
+        "G28"
+      ],
+      "glonass": [
+        "R24",
+        "R21",
+        "R22"
+      ],
+      "n_fit": 30,
+      "min_training_reference": 0.032,
+      "max_training_reference": 0.126,
+      "model_params": {
+        "S7_LR": {
+          "intercept": 0.06873905356839953,
+          "slope": 0.25088215508828504
+        },
+        "S7_RBF": {
+          "train_mean": -0.0024143615748717815,
+          "train_std": 0.03414878148810615,
+          "centers": [
+            -1.1964957167902786,
+            -0.528768706693647,
+            -0.09526853930066309,
+            0.2831526327360281,
+            0.9838714587570363
+          ],
+          "width": 1.0,
+          "ridge": 0.5,
+          "weights": [
+            0.07670098851998168,
+            -0.01220945245683106,
+            -0.010691764949749518,
+            -0.0024877230061094596,
+            0.005528727047478087,
+            0.0071137711094825355
+          ]
+        },
+        "S7_RF": {
+          "n_estimators": 500,
+          "max_depth": 3,
+          "min_samples_leaf": 3,
+          "max_features": 1.0,
+          "bootstrap": true,
+          "random_state": 201708,
+          "n_jobs": 1
+        },
+        "S8_LR": {
+          "intercept": 0.06876537578112486,
+          "slope": 0.2509707901481106
+        },
+        "S8_RBF": {
+          "train_mean": -0.0025183904765113357,
+          "train_std": 0.034212652994648235,
+          "centers": [
+            -1.2093571819213245,
+            -0.5844738655581896,
+            -0.04034552619256529,
+            0.2544637293965573,
+            0.976900340715405
+          ],
+          "width": 1.0,
+          "ridge": 0.5,
+          "weights": [
+            0.07725440747108685,
+            -0.01192884945191948,
+            -0.011256946846543886,
+            -0.0017800830657700303,
+            0.004261197561620629,
+            0.006687601430788471
+          ]
+        },
+        "S8_RF": {
+          "n_estimators": 500,
+          "max_depth": 3,
+          "min_samples_leaf": 3,
+          "max_features": 1.0,
+          "bootstrap": true,
+          "random_state": 201708,
+          "n_jobs": 1
+        }
+      }
+    }
+  }
+}
